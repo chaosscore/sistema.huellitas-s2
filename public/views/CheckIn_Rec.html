@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check-in - Clínica Veterinaria Huellitas</title>
+    
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/checkin.css" />
+</head>
+<body>
+    <div class="clinica-veterinaria-huellitas-make">
+        
+        <header class="header">
+            <div class="header-info">
+                <div class="logo-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+                </div>
+                <div class="header-text">
+                    <h1>Clínica Veterinaria Huellitas</h1>
+                    <p>Panel de Recepción</p>
+                </div>
+            </div>
+            <button class="btn-outline" onclick="window.location.href='/'">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg>
+                Cerrar Sesión
+            </button>
+        </header>
+
+        <main class="main-content">
+            
+            <div class="back-btn-container">
+                <button class="btn-outline" onclick="window.location.href='/recepcion'" style="border: none; background: transparent; padding-left: 0;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                    Volver al Panel
+                </button>
+            </div>
+
+            <h2 class="page-title">Check-in y Cola de Espera</h2>
+
+            <section class="stats-cards-container">
+                <div class="stat-card card-agendados">
+                    <span class="stat-number" id="count-agendados">0</span>
+                    <span class="stat-desc">Agendados</span>
+                </div>
+                <div class="stat-card card-espera">
+                    <span class="stat-number" id="count-espera">0</span>
+                    <span class="stat-desc">En Espera</span>
+                </div>
+                <div class="stat-card card-consulta">
+                    <span class="stat-number" id="count-consulta">0</span>
+                    <span class="stat-desc">En Consulta</span>
+                </div>
+                <div class="stat-card card-finalizados">
+                    <span class="stat-number" id="count-finalizados">0</span>
+                    <span class="stat-desc">Finalizados</span>
+                </div>
+            </section>
+
+            <section class="table-card">
+                <div class="table-header">
+                    <h3>Lista de Pacientes del Día</h3>
+                </div>
+                <div class="table-container">
+                    <table class="patient-table" id="patients-table">
+                        <thead>
+                            <tr>
+                                <th>Mascota</th>
+                                <th>Propietario</th>
+                                <th>Hora</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="patients-tbody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/checkin.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta charset="utf-8" />
+  <title>Huellitas - Panel Veterinario</title>
+  
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/veterinario.css" />
+</head>
+<body>
+
+<div class="clinica-veterinaria-huellitas-make">
+  <header class="header">
+    <div class="header-info">
+      <div class="logo-container">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+      </div>
+      <div class="header-text">
+        <div class="cl-nica-veterinaria-huellitas">Clínica Veterinaria Huellitas</div>
+        <div class="panel-veterinario">Panel Veterinario</div>
+      </div>
+    </div>
+    <button class="btn-outline" onclick="window.location.href='/'">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg>
+      Cerrar Sesión
+    </button>
+  </header>
+
+  <main class="body">
+    <div class="main-content">
+      <div class="heading-2">
+        <h2 class="panel-principal-veterinario">Panel Principal - Veterinario</h2>
+      </div>
+      
+      <div class="cards-grid">
+        <div class="access-card card-green" id="btn-consulta">
+          <div class="card-top">
+            <div class="icon-box bg-green-grad">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg>
+            </div>
+            <div class="card-text">
+              <h3>Consulta Médica</h3>
+              <p>Expediente clínico y registro de consultas</p>
+            </div>
+          </div>
+          <div class="card-footer"><span class="acceder">Acceder →</span></div>
+        </div>
+
+        <div class="access-card card-blue" id="btn-vacunacion">
+          <div class="card-top">
+            <div class="icon-box bg-blue-grad">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"></path><path d="m17 7 3-3"></path><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"></path><path d="m9 11 4 4"></path><path d="m5 19-3 3"></path><path d="m14 4 6 6"></path></svg>
+            </div>
+            <div class="card-text">
+              <h3>Control de Vacunación</h3>
+              <p>Historial y registro de vacunas</p>
+            </div>
+          </div>
+          <div class="card-footer"><span class="acceder">Acceder →</span></div>
+        </div>
+
+        <div class="access-card card-purple" id="btn-cola">
+          <div class="card-top">
+            <div class="icon-box bg-purple-grad">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div class="card-text">
+              <h3>Cola de Pacientes</h3>
+              <p>Pacientes en sala de espera</p>
+            </div>
+          </div>
+          <div class="card-footer"><span class="acceder">Acceder →</span></div>
+        </div>
+      </div>
+
+      <div class="stats-container">
+        <div class="stat-item bg-light-green">
+          <span class="stat-label">Consultas Hoy</span>
+          <span class="stat-value text-green">8</span>
+        </div>
+        <div class="stat-item bg-light-purple">
+          <span class="stat-label">Pacientes en Espera</span>
+          <span class="stat-value text-purple">3</span>
+        </div>
+        <div class="stat-item bg-light-blue">
+          <span class="stat-label">Vacunas Aplicadas</span>
+          <span class="stat-value text-blue">15</span>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/veterinario.js"></script>
+</body>
+</html>

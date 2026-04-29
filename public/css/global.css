@@ -1,0 +1,131 @@
+/* Fuente principal de la aplicación */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* --- 1. RESET Y ESTILOS BASE --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f9fafb;
+    color: #101828;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* --- 2. CABECERA (HEADER) COMPARTIDA --- */
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-container {
+    background: linear-gradient(135deg, #00c950 0%, #00a63e 100%);
+    border-radius: 16px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 6px -4px rgba(0,0,0,0.1);
+}
+
+.header-text h1 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #101828;
+}
+
+.header-text p {
+    color: #6a7282;
+    font-size: 14px;
+}
+
+/* --- 3. BOTONES COMPARTIDOS --- */
+.btn-outline {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0a0a0a;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-outline:hover {
+    background: #f3f3f5;
+}
+
+.btn-outline:active {
+    transform: translateY(1px);
+}
+
+.btn-primary {
+    background: #00a63e;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background: #008f35;
+}
+
+/* --- 4. CONTENEDORES DE DISEÑO --- */
+.main-content {
+    padding: 32px 24px;
+    max-width: 1200px; /* Unificado para que todas las pantallas midan igual */
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #101828;
+}
+
+.back-btn-container {
+    display: flex;
+    justify-content: flex-start;
+}
